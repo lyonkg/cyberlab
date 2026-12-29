@@ -1,0 +1,51 @@
+name: Devenir sponsor
+description: Proposer de soutenir CyberLab et discuter d’un palier de sponsoring
+title: "[Sponsoring] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de votre intérêt pour CyberLab !
+        **Cette issue est publique.** N’indiquez pas d’adresse e-mail personnelle, de numéro de téléphone,
+        de coordonnées bancaires ni d’autres informations confidentielles.
+  - type: input
+    id: organization
+    attributes:
+      label: Organisation ou nom public
+      description: Nom de l’entreprise, de l’association ou nom public sous lequel vous souhaitez soutenir CyberLab.
+      placeholder: Nom de votre organisation
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Palier envisagé
+      options:
+        - Supporter — 50 €/mois
+        - Partenaire — 250 €/mois
+        - Sponsor principal — 1 000 €/mois
+        - À définir ensemble
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Site web
+      placeholder: https://exemple.fr
+    validations:
+      required: false
+  - type: input
+    id: module
+    attributes:
+      label: Module ou lab souhaité
+      description: Facultatif, pour les paliers Partenaire et Sponsor principal.
+      placeholder: Par exemple, Protocoles RFID et NFC
+    validations:
+      required: false
+  - type: textarea
+    id: message
+    attributes:
+      label: Message
+      description: Décrivez votre projet ou vos questions.
+    validations:
+      required: false
